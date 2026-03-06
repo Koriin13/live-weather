@@ -1,5 +1,5 @@
 import './App.css';
-import { use, useState } from 'react';
+import { useState } from 'react';
 
 const apikey = {
   key: "408859c53e03edbc67f117ef5539531e",
